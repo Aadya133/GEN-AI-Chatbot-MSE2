@@ -11,3 +11,13 @@ Bug 1 → Even after fixing bugs 2–5, the bot still refuses every response —
 
 The bugs are ordered by discovery difficulty, forcing students to debug in layers: crash → training failure → inference failure.
 
+# Bugs Fixed
+Bug 2: Fixed preprocessing issue (isdigit → isalnum) so vocabulary is built correctly.
+
+Bug 3: Fixed one-hot encoding (0.0 → 1.0) so inputs are no longer empty.
+
+Bug 4: Corrected tanh derivative (1 + h² → 1 − h²) so training works properly.
+
+Bug 5: Reduced confidence threshold (0.95 → 0.3) so valid predictions are accepted.
+
+Bug 1: Fixed inference logic so bot does not reject all responses.
